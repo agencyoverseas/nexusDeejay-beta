@@ -1,6 +1,6 @@
 # Licences des composants tiers
 
-À compléter à chaque dépendance ajoutée (phases 3 et 11).
+Composants tiers de nexusDeejay (by NexusAI Agency). Mis à jour à chaque dépendance ajoutée.
 
 ## Projets de référence (logique reprise ou réécrite)
 
@@ -21,7 +21,7 @@
 
 - serato-tools 7.1.0 (utilisé comme dépendance : bibliothèque, crates, tags Serato) — MIT — bvandrc — https://github.com/bvandrc/serato-tools
 - mutagen 1.48.1 (lecture et écriture des tags audio) — GPL-2.0 ou ultérieure — Michael Urman, Christoph Reiter et contributeurs (projet Quod Libet) — https://github.com/quodlibet/mutagen
-  Remarque : la GPL n'impose rien pour un usage personnel. Si l'app est un jour distribuée à d'autres, le moteur qui embarque mutagen devra l'être sous GPL (code source fourni), ou mutagen devra être remplacé.
+  Remarque : depuis la bêta du 20/12/2026, l'app est distribuée à des testeurs. Le moteur embarque mutagen (GPL) : son code source est fourni sur simple demande à hello@nexusai-agency.fr (offre écrite valable 3 ans, rappelée dans l'onglet À propos). Pour une version commerciale fermée, mutagen devra être remplacé (voir docs/A_VERIFIER.md).
 - tqdm 4.70.2 (dépendance de serato-tools) — MPL-2.0 et MIT — tqdm developers — https://github.com/tqdm/tqdm
 - colorama 0.4.6 (dépendance de tqdm sous Windows) — BSD-3-Clause — Jonathan Hartley — https://github.com/tartley/colorama
 - SQLite (via le module sqlite3 de Python) — domaine public
@@ -53,3 +53,9 @@
 - Vite, @vitejs/plugin-react — MIT
 - TypeScript — Apache-2.0
 - pytest — MIT
+
+## Bêta (20/12/2026)
+
+- Plugins Tauri updater, process et opener (mises à jour, redémarrage, ouverture de liens) — MIT ou Apache-2.0 — The Tauri Programme within The Commons Conservancy
+- Sources de FFmpeg 9.1 et recette `build_ffmpeg.sh` : jointes à chaque version sur https://github.com/agencyoverseas/nexusDeejay-beta/releases
+- Sur Mac, le mode précis (Demucs, PyTorch) n'est pas inclus dans la bêta.
