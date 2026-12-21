@@ -34,7 +34,7 @@ Pour savoir quel Mac tu as : menu Pomme > « À propos de ce Mac ». « Puce App
    - ou : **Réglages Système > Confidentialité et sécurité**, tout en bas, à côté de « nexusDeejay Bêta a été bloqué », clique sur **Ouvrir quand même**.
 4. Ensuite, elle s'ouvre normalement.
 
-Sur Mac, le **mode précis** (séparation de la batterie) n'est pas encore disponible dans cette bêta : l'analyse rapide fonctionne normalement.
+Sur Mac, le **mode précis** (séparation de la batterie) marche sur les Mac Apple Silicon avec macOS 14 ou plus récent. Sur les Mac Intel, il n'est pas disponible (PyTorch ne fournit plus de version pour Intel) : l'analyse rapide fonctionne normalement.
 
 ## Premier lancement
 
