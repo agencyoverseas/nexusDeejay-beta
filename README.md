@@ -57,8 +57,8 @@ Puis une visite guidée te montre chaque onglet (relançable depuis l'onglet **A
 
 ## Mises à jour
 
-- **Windows** : l'app vérifie toute seule et propose « Installer » dans le bandeau en haut.
-- **Mac** : télécharge la nouvelle version sur cette page et remplace l'ancienne dans Applications (tes réglages sont gardés).
+- **Windows et Mac** : quand une nouvelle version sort, l'app l'annonce (bandeau en haut et notification) avec un bouton « Mettre à jour ».
+- **Mac** : en attendant la mise à jour automatique, télécharge la nouvelle version sur cette page et remplace l'ancienne dans Applications (tes réglages sont gardés).
 
 La bêta s'arrête 60 jours après la date de fabrication de ta version ; chaque mise à jour prolonge l'essai.
 
@@ -67,10 +67,6 @@ La bêta s'arrête 60 jours après la date de fabrication de ta version ; chaque
 Dans l'app : onglet **Aide > Envoyer un retour**. Le message part avec la version, ton système, ta version de Serato et les dernières erreurs, jamais ta musique ni tes données perso.
 
 Ou par e-mail : hello@nexusai-agency.fr
-
-## Licences
-
-Code source de nexusDeejay non publié. Composants tiers : voir [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md). Les sources de FFmpeg (LGPL) et la recette de compilation sont jointes à chaque version. Le code source du moteur (qui utilise mutagen, GPL) est fourni sur simple demande à hello@nexusai-agency.fr.
 
 Serato et Serato DJ Pro sont des marques de Serato Limited. nexusDeejay est un outil indépendant, ni affilié ni approuvé par Serato.
 
