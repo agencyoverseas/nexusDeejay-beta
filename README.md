@@ -29,12 +29,13 @@ Pour savoir quel Mac tu as : menu Pomme > « À propos de ce Mac ». « Puce App
 
 1. Télécharge le fichier `.dmg` qui correspond à ton Mac et ouvre-le.
 2. Glisse **nexusDeejay Bêta** dans le dossier **Applications**.
-3. La première fois, macOS refuse de l'ouvrir (app non signée par Apple). Deux façons de passer :
-   - dans Applications, **clic droit** (ou Ctrl + clic) sur nexusDeejay Bêta > **Ouvrir**, puis **Ouvrir** dans la fenêtre qui s'affiche ;
-   - ou : **Réglages Système > Confidentialité et sécurité**, tout en bas, à côté de « nexusDeejay Bêta a été bloqué », clique sur **Ouvrir quand même**.
+3. La première fois, macOS refuse de l'ouvrir (app pas encore signée par Apple) :
+   - double-clique sur nexusDeejay Bêta dans Applications : macOS affiche un message de blocage, clique sur **Terminé** (ou **OK**) ;
+   - ouvre **Réglages Système > Confidentialité et sécurité**, descends tout en bas : à côté de « nexusDeejay Bêta a été bloqué », clique sur **Ouvrir quand même**, puis confirme avec ton mot de passe ou Touch ID ;
+   - sur macOS 14 ou plus ancien, tu peux aussi faire **clic droit** (ou Ctrl + clic) sur l'app > **Ouvrir**.
 4. Ensuite, elle s'ouvre normalement.
 
-Sur Mac, le **mode précis** (séparation de la batterie) marche sur les Mac Apple Silicon avec macOS 14 ou plus récent. Sur les Mac Intel, il n'est pas disponible (PyTorch ne fournit plus de version pour Intel) : l'analyse rapide fonctionne normalement.
+Sur Mac, le **mode précis** (séparation de la batterie) marche sur les Mac Apple Silicon avec macOS 14 ou plus récent. Sur les Mac Intel, il n'est pas disponible : l'analyse rapide fonctionne normalement.
 
 ## Premier lancement
 
